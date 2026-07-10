@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GeoCalc PHP</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
+    
 <div class="container">
 
     <h1>📐 GeoCalc PHP</h1>
@@ -22,50 +22,26 @@
 
     <div class="cards">
 
-        <button> <a href="quadrado.php" class="card">⬜ Área do Quadrado</a> </button>
-        <br>
-        <br>
+        <a href="quadrado.php" class="card">⬜ Área do Quadrado</a>
 
-        <button>   <a href="retangulo.php" class="card">▭ Área do Retângulo</a> </button>
-        <br>
-        <br>
+        <a href="retangulo.php" class="card">▭ Área do Retângulo</a>
 
-        <button> <a href="triangulo.php" class="card">🔺 Área do Triângulo</a> </button>
-        <br>
-        <br>
+        <a href="triangulo.php" class="card">🔺 Área do Triângulo</a>
 
-        <button>  <a href="circulo.php" class="card">⚪ Área do Círculo</a> </button>
-        <br>
-        <br>
+        <a href="circulo.php" class="card">⚪ Área do Círculo</a>
 
-        <button> <a href="trapezio.php" class="card">🔷 Área do Trapézio</a> </button>
-        <br>
-        <br>
+        <a href="trapezio.php" class="card">🔷 Área do Trapézio</a>
 
-        <button>  <a href="cubo.php" class="card">🧊 Volume do Cubo</a> </button>
-        <br>
-        <br>
+        <a href="cubo.php" class="card">🧊 Volume do Cubo</a>
 
-        <button>  <a href="paralelepipedo.php" class="card">📦 Volume do Paralelepípedo</a> </button>
-        <br>
-        <br>
+        <a href="paralelepipedo.php" class="card">📦 Volume do Paralelepípedo</a>
 
-        <button> <a href="cilindro.php" class="card">🥫 Volume do Cilindro</a> </button>
-        <br>
-        <br>
+        <a href="cilindro.php" class="card">🥫 Volume do Cilindro</a>
 
-        <button> <a href="cone.php" class="card">🔺 Volume do Cone</a> </button>
-        <br>
-        <br>
+        <a href="cone.php" class="card">🔺 Volume do Cone</a>
 
-        <button> <a href="esfera.php" class="card">🌐 Volume da Esfera</a> </button>
-        <br>
-        <br>
-
+        <a href="esfera.php" class="card">🌐 Volume da Esfera</a>
 
     </div>
 
 </div>
-
-</body>
-</html>
